@@ -1,5 +1,5 @@
 # Welcome to the Swaroop2sky wiki!
- ![Image](https://raw.githubusercontent.com/S2Sofficial/swaroop2sky/wiki/Wiki/Adobe_Post_20210619_1357060.3399142612728401.png)
+ ![Image](https://raw.githubusercontent.com/S2Sofficial/swaroop2sky/main/Wiki/Adobe_Post_20210619_1357060.3399142612728401.png)
 
  In this page, you will know how can you contribute to **swaroop2sky** website which you can see here. 👉[Swaroop2sky](https://s2sofficial.github.io/swaroop2sky/)👈
 
@@ -26,7 +26,7 @@
 
 ## [Subscribe to Swaroop2sky](https://youtube.com/channel/UCwtEt0HV9AR4LLCFWNRLDvg)
 New Video Every Week 
-![Swaroop2sky on YouTube ](https://raw.githubusercontent.com/S2Sofficial/swaroop2sky/wiki/Wiki/IMG_20210619_151342.jpg)
+![Swaroop2sky on YouTube ](https://raw.githubusercontent.com/S2Sofficial/swaroop2sky/main/Wiki/IMG_20210619_151342.jpg)
 Subscribe Now 
 ## [Join our Telegram Group](https://t.me/swaroop2skyS2S)
 ## [Follow me on Instagram](https://instagram.com/swaroop2sky)
