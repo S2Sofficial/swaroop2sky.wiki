@@ -12,6 +12,8 @@
 >> - [x] Add HomePage for Swaroop2sky
 >> - [x] Add YouTube Playlist Links
 >> - [ ] Add Updates Section for Latest Videos
+>> - [ ] Add JavaScript to this Webpage
+>> - [ ] Add Subpages 
 >> - [ ] Change Font
 >> - [ ] Add More Goals
 
